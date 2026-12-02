@@ -21,6 +21,9 @@ vim.o.number = true
 --  Experiment for yourself to see if you like it!
 vim.o.relativenumber = true
 
+vim.o.fixeol = false
+vim.o.eol = false
+
 -- Disable the mouse
 vim.o.mouse = nil
 
